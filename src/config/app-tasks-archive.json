@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "title": "Define app vision",
+    "description": "Collaborate with the coding agent to fill documentation/DOC_APP_VISION.md (problem, persona, app role). Replace placeholder bullets with real prose and change Vision status from DRAFT to ACTIVE when complete.",
+    "status": "done"
+  }
+]
